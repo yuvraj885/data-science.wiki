@@ -1,1 +1,13 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.searchenginejournal.com%2Fdata-science-seo%2F339277%2F&psig=AOvVaw3bkG-q-OJ_-n3vzn0L0oeB&ust=1652287071877000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCKjFlJKv1fcCFQAAAAAdAAAAABAD)``Welcome to the data-science wiki!
+![Screenshot (89)](https://user-images.githubusercontent.com/68633986/168109830-14ec6522-4604-4c31-9fb1-d59246734db3.png)
+![Screenshot (90)](https://user-images.githubusercontent.com/68633986/168109839-0b872a2a-fb46-42a5-97b3-48b5cfe91044.png)
+![Screenshot (91)](https://user-images.githubusercontent.com/68633986/168109846-de6561bb-e599-4c06-ba34-9cbde5ea47eb.png)
+![Screenshot (92)](https://user-images.githubusercontent.com/68633986/168109859-747801ea-2f2f-41d8-a9f8-d802c42c7154.png)
+![Screenshot (93)](https://user-images.githubusercontent.com/68633986/168109869-c52e6202-5c12-4085-9d35-d742d14f07d9.png)
+![Screenshot (94)](https://user-images.githubusercontent.com/68633986/168109878-9a731591-f886-41be-be12-5be398cf659a.png)
+![Screenshot (95)](https://user-images.githubusercontent.com/68633986/168109891-db63c004-4813-4536-a0b1-8dbe71c58732.png)
+![Screenshot (96)](https://user-images.githubusercontent.com/68633986/168109901-8c5dd8cf-7d60-4261-b5a1-776acb8b5758.png)
+![Screenshot (97)](https://user-images.githubusercontent.com/68633986/168109912-5945b8d6-cd32-480d-a0aa-e50d17bb7f22.png)
+![Screenshot (98)](https://user-images.githubusercontent.com/68633986/168109926-7048024d-631e-4f12-9f4d-fcebee5dfda0.png)
+![Screenshot (106)](https://user-images.githubusercontent.com/68633986/168109952-2843db0a-01e9-403a-9231-098bcf5da1c8.png)
+![Screenshot (103)](https://user-images.githubusercontent.com/68633986/168109970-17795099-114b-48a5-a5f1-f20f361a9cd0.png)
+
